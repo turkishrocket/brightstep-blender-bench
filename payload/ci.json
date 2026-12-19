@@ -1,0 +1,688 @@
+{
+ "blender": [
+  "4.2.23",
+  "5.3.1"
+ ],
+ "os": [
+  "linux",
+  "windows",
+  "macos-arm"
+ ],
+ "zip": "dist/easy_full_body_ik-0.0.7.zip",
+ "timeout": 1200,
+ "job_timeout": 60,
+ "shards": 6,
+ "cases": [
+  {
+   "name": "cov__ue5_reach",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__ue5_reach.json",
+    "ue5:reach",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__ue5_upper",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__ue5_upper.json",
+    "ue5:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__ue5_step",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__ue5_step.json",
+    "ue5:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__ue5_hold",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__ue5_hold.json",
+    "ue5:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__ue5_poles",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__ue5_poles.json",
+    "ue5:poles",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__vroid_reach",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__vroid_reach.json",
+    "vroid:reach",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__vroid_upper",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__vroid_upper.json",
+    "vroid:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__vroid_step",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__vroid_step.json",
+    "vroid:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__vroid_hold",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__vroid_hold.json",
+    "vroid:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__vroid_poles",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__vroid_poles.json",
+    "vroid:poles",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__daz_reach",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__daz_reach.json",
+    "daz:reach",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__daz_upper",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__daz_upper.json",
+    "daz:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__daz_step",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__daz_step.json",
+    "daz:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__daz_hold",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__daz_hold.json",
+    "daz:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__daz_poles",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__daz_poles.json",
+    "daz:poles",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__mpfbsim_reach",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__mpfbsim_reach.json",
+    "mpfbsim:reach",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__mpfbsim_upper",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__mpfbsim_upper.json",
+    "mpfbsim:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__mpfbsim_step",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__mpfbsim_step.json",
+    "mpfbsim:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__mpfbsim_hold",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__mpfbsim_hold.json",
+    "mpfbsim:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__mpfbsim_poles",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__mpfbsim_poles.json",
+    "mpfbsim:poles",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__noclav_reach",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__noclav_reach.json",
+    "noclav:reach",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__noclav_upper",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__noclav_upper.json",
+    "noclav:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__noclav_step",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__noclav_step.json",
+    "noclav:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__noclav_hold",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__noclav_hold.json",
+    "noclav:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "cov__noclav_poles",
+   "args": [
+    "--python",
+    "bench/bench_cov.py",
+    "--",
+    "{OUT}/cov__noclav_poles.json",
+    "noclav:poles",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho1__q_ubc_m_upper",
+   "args": [
+    "--python",
+    "bench/bench_ho.py",
+    "--",
+    "{OUT}/exho1__q_ubc_m_upper.json",
+    "q_ubc_m:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho1__q_ubc_m_step",
+   "args": [
+    "--python",
+    "bench/bench_ho.py",
+    "--",
+    "{OUT}/exho1__q_ubc_m_step.json",
+    "q_ubc_m:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho1__q_ubc_m_hold",
+   "args": [
+    "--python",
+    "bench/bench_ho.py",
+    "--",
+    "{OUT}/exho1__q_ubc_m_hold.json",
+    "q_ubc_m:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho1__q_ubc_f_upper",
+   "args": [
+    "--python",
+    "bench/bench_ho.py",
+    "--",
+    "{OUT}/exho1__q_ubc_f_upper.json",
+    "q_ubc_f:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho1__q_ubc_f_step",
+   "args": [
+    "--python",
+    "bench/bench_ho.py",
+    "--",
+    "{OUT}/exho1__q_ubc_f_step.json",
+    "q_ubc_f:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho1__q_ubc_f_hold",
+   "args": [
+    "--python",
+    "bench/bench_ho.py",
+    "--",
+    "{OUT}/exho1__q_ubc_f_hold.json",
+    "q_ubc_f:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho1__mpfb_game_m_upper",
+   "args": [
+    "--python",
+    "bench/bench_ho.py",
+    "--",
+    "{OUT}/exho1__mpfb_game_m_upper.json",
+    "mpfb_game_m:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho1__mpfb_game_m_step",
+   "args": [
+    "--python",
+    "bench/bench_ho.py",
+    "--",
+    "{OUT}/exho1__mpfb_game_m_step.json",
+    "mpfb_game_m:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho1__mpfb_game_m_hold",
+   "args": [
+    "--python",
+    "bench/bench_ho.py",
+    "--",
+    "{OUT}/exho1__mpfb_game_m_hold.json",
+    "mpfb_game_m:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho1__mpfb_rigify_f_upper",
+   "args": [
+    "--python",
+    "bench/bench_ho.py",
+    "--",
+    "{OUT}/exho1__mpfb_rigify_f_upper.json",
+    "mpfb_rigify_f:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho1__mpfb_rigify_f_step",
+   "args": [
+    "--python",
+    "bench/bench_ho.py",
+    "--",
+    "{OUT}/exho1__mpfb_rigify_f_step.json",
+    "mpfb_rigify_f:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho1__mpfb_rigify_f_hold",
+   "args": [
+    "--python",
+    "bench/bench_ho.py",
+    "--",
+    "{OUT}/exho1__mpfb_rigify_f_hold.json",
+    "mpfb_rigify_f:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho2__kaykit_adv_upper",
+   "args": [
+    "--python",
+    "bench/bench_ho2.py",
+    "--",
+    "{OUT}/exho2__kaykit_adv_upper.json",
+    "kaykit_adv:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho2__kaykit_adv_step",
+   "args": [
+    "--python",
+    "bench/bench_ho2.py",
+    "--",
+    "{OUT}/exho2__kaykit_adv_step.json",
+    "kaykit_adv:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho2__kaykit_adv_hold",
+   "args": [
+    "--python",
+    "bench/bench_ho2.py",
+    "--",
+    "{OUT}/exho2__kaykit_adv_hold.json",
+    "kaykit_adv:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho2__kaykit_adv_poles",
+   "args": [
+    "--python",
+    "bench/bench_ho2.py",
+    "--",
+    "{OUT}/exho2__kaykit_adv_poles.json",
+    "kaykit_adv:poles",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho2__kenney_ac1_upper",
+   "args": [
+    "--python",
+    "bench/bench_ho2.py",
+    "--",
+    "{OUT}/exho2__kenney_ac1_upper.json",
+    "kenney_ac1:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho2__kenney_ac1_step",
+   "args": [
+    "--python",
+    "bench/bench_ho2.py",
+    "--",
+    "{OUT}/exho2__kenney_ac1_step.json",
+    "kenney_ac1:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho2__kenney_ac1_hold",
+   "args": [
+    "--python",
+    "bench/bench_ho2.py",
+    "--",
+    "{OUT}/exho2__kenney_ac1_hold.json",
+    "kenney_ac1:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho2__kenney_ac1_poles",
+   "args": [
+    "--python",
+    "bench/bench_ho2.py",
+    "--",
+    "{OUT}/exho2__kenney_ac1_poles.json",
+    "kenney_ac1:poles",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho2__mpfb_cmu_upper",
+   "args": [
+    "--python",
+    "bench/bench_ho2.py",
+    "--",
+    "{OUT}/exho2__mpfb_cmu_upper.json",
+    "mpfb_cmu:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho2__mpfb_cmu_step",
+   "args": [
+    "--python",
+    "bench/bench_ho2.py",
+    "--",
+    "{OUT}/exho2__mpfb_cmu_step.json",
+    "mpfb_cmu:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho2__mpfb_cmu_hold",
+   "args": [
+    "--python",
+    "bench/bench_ho2.py",
+    "--",
+    "{OUT}/exho2__mpfb_cmu_hold.json",
+    "mpfb_cmu:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho2__mpfb_cmu_poles",
+   "args": [
+    "--python",
+    "bench/bench_ho2.py",
+    "--",
+    "{OUT}/exho2__mpfb_cmu_poles.json",
+    "mpfb_cmu:poles",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho3__mpfb_def_f_upper",
+   "args": [
+    "--python",
+    "bench/bench_ho3.py",
+    "--",
+    "{OUT}/exho3__mpfb_def_f_upper.json",
+    "mpfb_def_f:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho3__mpfb_def_f_step",
+   "args": [
+    "--python",
+    "bench/bench_ho3.py",
+    "--",
+    "{OUT}/exho3__mpfb_def_f_step.json",
+    "mpfb_def_f:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho3__mpfb_def_f_hold",
+   "args": [
+    "--python",
+    "bench/bench_ho3.py",
+    "--",
+    "{OUT}/exho3__mpfb_def_f_hold.json",
+    "mpfb_def_f:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho3__mpfb_def_f_poles",
+   "args": [
+    "--python",
+    "bench/bench_ho3.py",
+    "--",
+    "{OUT}/exho3__mpfb_def_f_poles.json",
+    "mpfb_def_f:poles",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho3__mpfb_dnt_m_upper",
+   "args": [
+    "--python",
+    "bench/bench_ho3.py",
+    "--",
+    "{OUT}/exho3__mpfb_dnt_m_upper.json",
+    "mpfb_dnt_m:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho3__mpfb_dnt_m_step",
+   "args": [
+    "--python",
+    "bench/bench_ho3.py",
+    "--",
+    "{OUT}/exho3__mpfb_dnt_m_step.json",
+    "mpfb_dnt_m:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho3__mpfb_dnt_m_hold",
+   "args": [
+    "--python",
+    "bench/bench_ho3.py",
+    "--",
+    "{OUT}/exho3__mpfb_dnt_m_hold.json",
+    "mpfb_dnt_m:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho3__mpfb_dnt_m_poles",
+   "args": [
+    "--python",
+    "bench/bench_ho3.py",
+    "--",
+    "{OUT}/exho3__mpfb_dnt_m_poles.json",
+    "mpfb_dnt_m:poles",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho3__mpfb_def_teen_upper",
+   "args": [
+    "--python",
+    "bench/bench_ho3.py",
+    "--",
+    "{OUT}/exho3__mpfb_def_teen_upper.json",
+    "mpfb_def_teen:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho3__mpfb_def_teen_step",
+   "args": [
+    "--python",
+    "bench/bench_ho3.py",
+    "--",
+    "{OUT}/exho3__mpfb_def_teen_step.json",
+    "mpfb_def_teen:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho3__mpfb_def_teen_hold",
+   "args": [
+    "--python",
+    "bench/bench_ho3.py",
+    "--",
+    "{OUT}/exho3__mpfb_def_teen_hold.json",
+    "mpfb_def_teen:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "exho3__mpfb_def_teen_poles",
+   "args": [
+    "--python",
+    "bench/bench_ho3.py",
+    "--",
+    "{OUT}/exho3__mpfb_def_teen_poles.json",
+    "mpfb_def_teen:poles",
+    "methods=ours,ikc"
+   ]
+  }
+ ]
+}
