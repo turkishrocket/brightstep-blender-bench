@@ -1,0 +1,224 @@
+{
+ "blender": [
+  "4.2.23",
+  "5.3.1"
+ ],
+ "os": [
+  "linux"
+ ],
+ "zip": "dist/easy_bas_relief-0.0.1.zip",
+ "timeout": 900,
+ "job_timeout": 60,
+ "shards": 10,
+ "cases": [
+  {
+   "name": "addon_tests",
+   "args": [
+    "--python",
+    "tests/test_addon.py",
+    "--",
+    "{OUT}/addon_tests.json"
+   ]
+  },
+  {
+   "name": "b00",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b00.json",
+    "0"
+   ]
+  },
+  {
+   "name": "b01",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b01.json",
+    "1"
+   ]
+  },
+  {
+   "name": "b02",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b02.json",
+    "2"
+   ]
+  },
+  {
+   "name": "b03",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b03.json",
+    "3"
+   ]
+  },
+  {
+   "name": "b04",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b04.json",
+    "4"
+   ]
+  },
+  {
+   "name": "b05",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b05.json",
+    "5"
+   ]
+  },
+  {
+   "name": "b06",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b06.json",
+    "6"
+   ]
+  },
+  {
+   "name": "b07",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b07.json",
+    "7"
+   ]
+  },
+  {
+   "name": "b08",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b08.json",
+    "8"
+   ]
+  },
+  {
+   "name": "b09",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b09.json",
+    "9"
+   ]
+  },
+  {
+   "name": "b10",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b10.json",
+    "10"
+   ]
+  },
+  {
+   "name": "b11",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b11.json",
+    "11"
+   ]
+  },
+  {
+   "name": "b12",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b12.json",
+    "12"
+   ]
+  },
+  {
+   "name": "b13",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b13.json",
+    "13"
+   ]
+  },
+  {
+   "name": "b14",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b14.json",
+    "14"
+   ]
+  },
+  {
+   "name": "b15",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b15.json",
+    "15"
+   ]
+  },
+  {
+   "name": "b16",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b16.json",
+    "16"
+   ]
+  },
+  {
+   "name": "b17",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b17.json",
+    "17"
+   ]
+  },
+  {
+   "name": "b18",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b18.json",
+    "18"
+   ]
+  },
+  {
+   "name": "b19",
+   "args": [
+    "--python",
+    "bench/bench.py",
+    "--",
+    "{OUT}/b19.json",
+    "19"
+   ]
+  }
+ ]
+}
