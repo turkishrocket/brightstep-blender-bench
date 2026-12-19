@@ -1,0 +1,59 @@
+name: blender
+on:
+  push:
+    branches: ["run/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: python3 ci/run_cases.py --matrix payload/ci.json >> "$GITHUB_OUTPUT"
+  test:
+    needs: plan
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    runs-on: ${{ matrix.runner }}
+    name: ${{ matrix.os }} blender ${{ matrix.blender }} shard ${{ matrix.shard }}
+    timeout-minutes: ${{ matrix.timeout }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - if: matrix.os == 'linux'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 libice6 libx11-6 libglu1-mesa >/dev/null
+      - id: cache
+        uses: actions/cache/restore@v4
+        with:
+          path: blender-dl
+          key: blender-${{ matrix.os }}-${{ matrix.blender }}
+      - name: run
+        shell: bash
+        run: python ci/run_cases.py --run payload/ci.json --os "${{ matrix.os }}" --blender "${{ matrix.blender }}" --shard "${{ matrix.shard }}" --shards "${{ matrix.shards }}"
+      # cache save must never turn a run red: no hashFiles (it timed out on linux 5.3.1, run 49238289612),
+      # a cheap shell check instead, plus continue-on-error and a short timeout. Red = a test failed.
+      - id: dl
+        if: always() && steps.cache.outputs.cache-hit != 'true'
+        shell: bash
+        run: if [ -n "$(ls -A blender-dl 2>/dev/null)" ]; then echo "have=1" >> "$GITHUB_OUTPUT"; fi
+      - if: always() && steps.dl.outputs.have == '1'
+        continue-on-error: true
+        timeout-minutes: 10
+        uses: actions/cache/save@v4
+        with:
+          path: blender-dl
+          key: blender-${{ matrix.os }}-${{ matrix.blender }}
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: out-${{ matrix.os }}-${{ matrix.blender }}-s${{ matrix.shard }}
+          path: payload/out
+          if-no-files-found: warn
+          retention-days: 7

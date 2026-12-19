@@ -1,0 +1,41 @@
+{
+ "blender": [
+  "4.2.23",
+  "5.3.1"
+ ],
+ "os": [
+  "linux",
+  "windows",
+  "macos-arm"
+ ],
+ "zip": "dist/easy_3d_print_texture-0.4.5.zip",
+ "timeout": 900,
+ "shards": 2,
+ "job_timeout": 25,
+ "cases": [
+  {
+   "name": "guid_ui10",
+   "args": [
+    "--python",
+    "tests/gui_ci_045q.py",
+    "--",
+    "{OUT}/guid_ui10",
+    "dist/easy_3d_print_texture-0.4.5.zip",
+    "1.0",
+    "gui_045q.py"
+   ]
+  },
+  {
+   "name": "guid_ui125",
+   "args": [
+    "--python",
+    "tests/gui_ci_045q.py",
+    "--",
+    "{OUT}/guid_ui125",
+    "dist/easy_3d_print_texture-0.4.5.zip",
+    "1.25",
+    "gui_045q.py"
+   ]
+  }
+ ]
+}
