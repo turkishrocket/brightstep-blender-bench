@@ -1,0 +1,1214 @@
+{
+ "blender": [
+  "4.2.23"
+ ],
+ "os": [
+  "linux"
+ ],
+ "zip": "dist/easy_mocap_cleanup-0.0.3.zip",
+ "timeout": 1500,
+ "job_timeout": 50,
+ "shards": 10,
+ "cases": [
+  {
+   "name": "metric_walk_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_walk_v0.json",
+    "metric:walk",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "metric_walk_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_walk_v1.json",
+    "metric:walk",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_walk_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_walk_v2.json",
+    "metric:walk",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_walk_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_walk_v3.json",
+    "metric:walk",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_walk_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_walk_v4.json",
+    "metric:walk",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_walk_fast_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_walk_fast_v0.json",
+    "metric:walk_fast",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "metric_walk_fast_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_walk_fast_v1.json",
+    "metric:walk_fast",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_walk_fast_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_walk_fast_v2.json",
+    "metric:walk_fast",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_walk_fast_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_walk_fast_v3.json",
+    "metric:walk_fast",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_walk_fast_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_walk_fast_v4.json",
+    "metric:walk_fast",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_run_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_run_v0.json",
+    "metric:run",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "metric_run_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_run_v1.json",
+    "metric:run",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_run_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_run_v2.json",
+    "metric:run",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_run_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_run_v3.json",
+    "metric:run",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_run_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_run_v4.json",
+    "metric:run",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_walk_back_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_walk_back_v0.json",
+    "metric:walk_back",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "metric_walk_back_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_walk_back_v1.json",
+    "metric:walk_back",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_walk_back_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_walk_back_v2.json",
+    "metric:walk_back",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_walk_back_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_walk_back_v3.json",
+    "metric:walk_back",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_walk_back_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_walk_back_v4.json",
+    "metric:walk_back",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_turn_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_turn_v0.json",
+    "metric:turn",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "metric_turn_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_turn_v1.json",
+    "metric:turn",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_turn_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_turn_v2.json",
+    "metric:turn",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_turn_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_turn_v3.json",
+    "metric:turn",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_turn_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_turn_v4.json",
+    "metric:turn",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_sidestep_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_sidestep_v0.json",
+    "metric:sidestep",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "metric_sidestep_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_sidestep_v1.json",
+    "metric:sidestep",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_sidestep_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_sidestep_v2.json",
+    "metric:sidestep",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_sidestep_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_sidestep_v3.json",
+    "metric:sidestep",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_sidestep_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_sidestep_v4.json",
+    "metric:sidestep",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_jump_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_jump_v0.json",
+    "metric:jump",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "metric_jump_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_jump_v1.json",
+    "metric:jump",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_jump_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_jump_v2.json",
+    "metric:jump",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_jump_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_jump_v3.json",
+    "metric:jump",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_jump_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_jump_v4.json",
+    "metric:jump",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_idle_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_idle_v0.json",
+    "metric:idle",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "metric_idle_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_idle_v1.json",
+    "metric:idle",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_idle_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_idle_v2.json",
+    "metric:idle",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_idle_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_idle_v3.json",
+    "metric:idle",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_idle_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_idle_v4.json",
+    "metric:idle",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_dance_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_dance_v0.json",
+    "metric:dance",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "metric_dance_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_dance_v1.json",
+    "metric:dance",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_dance_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_dance_v2.json",
+    "metric:dance",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_dance_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_dance_v3.json",
+    "metric:dance",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_dance_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_dance_v4.json",
+    "metric:dance",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_stop_start_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_stop_start_v0.json",
+    "metric:stop_start",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "metric_stop_start_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_stop_start_v1.json",
+    "metric:stop_start",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_stop_start_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_stop_start_v2.json",
+    "metric:stop_start",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "metric_stop_start_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_stop_start_v3.json",
+    "metric:stop_start",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "metric_stop_start_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_stop_start_v4.json",
+    "metric:stop_start",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_walk_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_walk_v0.json",
+    "mixamo:walk",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "mixamo_walk_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_walk_v1.json",
+    "mixamo:walk",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_walk_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_walk_v2.json",
+    "mixamo:walk",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_walk_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_walk_v3.json",
+    "mixamo:walk",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_walk_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_walk_v4.json",
+    "mixamo:walk",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_walk_fast_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_walk_fast_v0.json",
+    "mixamo:walk_fast",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "mixamo_walk_fast_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_walk_fast_v1.json",
+    "mixamo:walk_fast",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_walk_fast_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_walk_fast_v2.json",
+    "mixamo:walk_fast",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_walk_fast_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_walk_fast_v3.json",
+    "mixamo:walk_fast",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_walk_fast_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_walk_fast_v4.json",
+    "mixamo:walk_fast",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_run_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_run_v0.json",
+    "mixamo:run",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "mixamo_run_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_run_v1.json",
+    "mixamo:run",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_run_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_run_v2.json",
+    "mixamo:run",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_run_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_run_v3.json",
+    "mixamo:run",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_run_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_run_v4.json",
+    "mixamo:run",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_walk_back_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_walk_back_v0.json",
+    "mixamo:walk_back",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "mixamo_walk_back_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_walk_back_v1.json",
+    "mixamo:walk_back",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_walk_back_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_walk_back_v2.json",
+    "mixamo:walk_back",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_walk_back_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_walk_back_v3.json",
+    "mixamo:walk_back",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_walk_back_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_walk_back_v4.json",
+    "mixamo:walk_back",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_turn_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_turn_v0.json",
+    "mixamo:turn",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "mixamo_turn_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_turn_v1.json",
+    "mixamo:turn",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_turn_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_turn_v2.json",
+    "mixamo:turn",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_turn_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_turn_v3.json",
+    "mixamo:turn",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_turn_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_turn_v4.json",
+    "mixamo:turn",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_sidestep_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_sidestep_v0.json",
+    "mixamo:sidestep",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "mixamo_sidestep_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_sidestep_v1.json",
+    "mixamo:sidestep",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_sidestep_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_sidestep_v2.json",
+    "mixamo:sidestep",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_sidestep_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_sidestep_v3.json",
+    "mixamo:sidestep",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_sidestep_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_sidestep_v4.json",
+    "mixamo:sidestep",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_jump_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_jump_v0.json",
+    "mixamo:jump",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "mixamo_jump_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_jump_v1.json",
+    "mixamo:jump",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_jump_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_jump_v2.json",
+    "mixamo:jump",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_jump_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_jump_v3.json",
+    "mixamo:jump",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_jump_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_jump_v4.json",
+    "mixamo:jump",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_idle_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_idle_v0.json",
+    "mixamo:idle",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "mixamo_idle_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_idle_v1.json",
+    "mixamo:idle",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_idle_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_idle_v2.json",
+    "mixamo:idle",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_idle_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_idle_v3.json",
+    "mixamo:idle",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_idle_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_idle_v4.json",
+    "mixamo:idle",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_dance_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_dance_v0.json",
+    "mixamo:dance",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "mixamo_dance_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_dance_v1.json",
+    "mixamo:dance",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_dance_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_dance_v2.json",
+    "mixamo:dance",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_dance_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_dance_v3.json",
+    "mixamo:dance",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_dance_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_dance_v4.json",
+    "mixamo:dance",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_stop_start_v0",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_stop_start_v0.json",
+    "mixamo:stop_start",
+    "base=0",
+    "dev={}"
+   ]
+  },
+  {
+   "name": "mixamo_stop_start_v1",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_stop_start_v1.json",
+    "mixamo:stop_start",
+    "base=0",
+    "dev={'swing':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_stop_start_v2",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_stop_start_v2.json",
+    "mixamo:stop_start",
+    "base=0",
+    "dev={'swing':1,'sw_lam':30000}"
+   ]
+  },
+  {
+   "name": "mixamo_stop_start_v3",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_stop_start_v3.json",
+    "mixamo:stop_start",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':3000}"
+   ]
+  },
+  {
+   "name": "mixamo_stop_start_v4",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_stop_start_v4.json",
+    "mixamo:stop_start",
+    "base=0",
+    "dev={'swing':1,'sw_raw':1,'sw_lam':30000}"
+   ]
+  }
+ ]
+}
