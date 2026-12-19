@@ -1,0 +1,269 @@
+{
+ "blender": [
+  "4.2.23",
+  "5.3.1"
+ ],
+ "os": [
+  "linux"
+ ],
+ "zip": "dist/easy_image_trace.zip",
+ "timeout": 1500,
+ "job_timeout": 75,
+ "shards": 5,
+ "cases": [
+  {
+   "name": "gh",
+   "args": [
+    "--python",
+    "b9/geohash.py",
+    "--",
+    "{OUT}/gh.json"
+   ]
+  },
+  {
+   "name": "stroke",
+   "args": [
+    "--python",
+    "pf/pf.py",
+    "--",
+    "{OUT}/stroke.json",
+    "stroke",
+    "x"
+   ]
+  },
+  {
+   "name": "b0_m1",
+   "args": [
+    "--python",
+    "b9/pfb.py",
+    "--",
+    "0",
+    "{OUT}/b0_m1.json",
+    "mesh",
+    "dir",
+    "m1"
+   ]
+  },
+  {
+   "name": "b0_m2",
+   "args": [
+    "--python",
+    "b9/pfb.py",
+    "--",
+    "0",
+    "{OUT}/b0_m2.json",
+    "mesh",
+    "dir",
+    "ho"
+   ]
+  },
+  {
+   "name": "b0_t0",
+   "args": [
+    "--python",
+    "b9/pfb.py",
+    "--",
+    "0",
+    "{OUT}/b0_t0.json",
+    "mesh",
+    "tuning",
+    "0,1,2,3,4"
+   ]
+  },
+  {
+   "name": "b0_t1",
+   "args": [
+    "--python",
+    "b9/pfb.py",
+    "--",
+    "0",
+    "{OUT}/b0_t1.json",
+    "mesh",
+    "tuning",
+    "5,6,7,8,9"
+   ]
+  },
+  {
+   "name": "b0_t2",
+   "args": [
+    "--python",
+    "b9/pfb.py",
+    "--",
+    "0",
+    "{OUT}/b0_t2.json",
+    "mesh",
+    "tuning",
+    "10,11,12,13,14"
+   ]
+  },
+  {
+   "name": "b0_t3",
+   "args": [
+    "--python",
+    "b9/pfb.py",
+    "--",
+    "0",
+    "{OUT}/b0_t3.json",
+    "mesh",
+    "tuning",
+    "15,16,17,18,19"
+   ]
+  },
+  {
+   "name": "b0.002_m1",
+   "args": [
+    "--python",
+    "b9/pfb.py",
+    "--",
+    "0.002",
+    "{OUT}/b0.002_m1.json",
+    "mesh",
+    "dir",
+    "m1"
+   ]
+  },
+  {
+   "name": "b0.002_m2",
+   "args": [
+    "--python",
+    "b9/pfb.py",
+    "--",
+    "0.002",
+    "{OUT}/b0.002_m2.json",
+    "mesh",
+    "dir",
+    "ho"
+   ]
+  },
+  {
+   "name": "b0.002_t0",
+   "args": [
+    "--python",
+    "b9/pfb.py",
+    "--",
+    "0.002",
+    "{OUT}/b0.002_t0.json",
+    "mesh",
+    "tuning",
+    "0,1,2,3,4"
+   ]
+  },
+  {
+   "name": "b0.002_t1",
+   "args": [
+    "--python",
+    "b9/pfb.py",
+    "--",
+    "0.002",
+    "{OUT}/b0.002_t1.json",
+    "mesh",
+    "tuning",
+    "5,6,7,8,9"
+   ]
+  },
+  {
+   "name": "b0.002_t2",
+   "args": [
+    "--python",
+    "b9/pfb.py",
+    "--",
+    "0.002",
+    "{OUT}/b0.002_t2.json",
+    "mesh",
+    "tuning",
+    "10,11,12,13,14"
+   ]
+  },
+  {
+   "name": "b0.002_t3",
+   "args": [
+    "--python",
+    "b9/pfb.py",
+    "--",
+    "0.002",
+    "{OUT}/b0.002_t3.json",
+    "mesh",
+    "tuning",
+    "15,16,17,18,19"
+   ]
+  },
+  {
+   "name": "b0.005_m1",
+   "args": [
+    "--python",
+    "b9/pfb.py",
+    "--",
+    "0.005",
+    "{OUT}/b0.005_m1.json",
+    "mesh",
+    "dir",
+    "m1"
+   ]
+  },
+  {
+   "name": "b0.005_m2",
+   "args": [
+    "--python",
+    "b9/pfb.py",
+    "--",
+    "0.005",
+    "{OUT}/b0.005_m2.json",
+    "mesh",
+    "dir",
+    "ho"
+   ]
+  },
+  {
+   "name": "b0.005_t0",
+   "args": [
+    "--python",
+    "b9/pfb.py",
+    "--",
+    "0.005",
+    "{OUT}/b0.005_t0.json",
+    "mesh",
+    "tuning",
+    "0,1,2,3,4"
+   ]
+  },
+  {
+   "name": "b0.005_t1",
+   "args": [
+    "--python",
+    "b9/pfb.py",
+    "--",
+    "0.005",
+    "{OUT}/b0.005_t1.json",
+    "mesh",
+    "tuning",
+    "5,6,7,8,9"
+   ]
+  },
+  {
+   "name": "b0.005_t2",
+   "args": [
+    "--python",
+    "b9/pfb.py",
+    "--",
+    "0.005",
+    "{OUT}/b0.005_t2.json",
+    "mesh",
+    "tuning",
+    "10,11,12,13,14"
+   ]
+  },
+  {
+   "name": "b0.005_t3",
+   "args": [
+    "--python",
+    "b9/pfb.py",
+    "--",
+    "0.005",
+    "{OUT}/b0.005_t3.json",
+    "mesh",
+    "tuning",
+    "15,16,17,18,19"
+   ]
+  }
+ ]
+}

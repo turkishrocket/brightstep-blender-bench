@@ -1,0 +1,180 @@
+{
+  "set": "heldout-messy1",
+  "mask_rule": "ink pixel = intended ink coverage >= 0.5 (255 in mask PNG)",
+  "images": [
+    {
+      "image": "tiny_01_window_badge.png",
+      "size": [
+        220,
+        150
+      ],
+      "kind": "tiny screenshot logo",
+      "objects": 1,
+      "shape": "ring badge with a two-peak mountain inside (ring has one hole; mountain is a separate island inside the ring) plus word PEAK, 4 letters, holes in P, A",
+      "mask": "tiny_01_window_badge_mask.png",
+      "layer_masks": [],
+      "notes": "220x150 crop of a light app window: grey title bar with a placeholder title bar, 1 px border, faint status line. Chrome is background, not ink.",
+      "ink_fraction": 0.0933
+    },
+    {
+      "image": "tiny_02_wordmark_upscaled.png",
+      "size": [
+        165,
+        66
+      ],
+      "kind": "tiny screenshot logo",
+      "objects": 1,
+      "shape": "word Nordly, 6 letters, holes in o, d (lower-case, heavy sans)",
+      "mask": "tiny_02_wordmark_upscaled_mask.png",
+      "layer_masks": [],
+      "notes": "rendered at 110x44, upscaled 1.5x bilinear to 165x66 (blurry screenshot), JPEG q70 artefacts, saved as PNG.",
+      "ink_fraction": 0.2017
+    },
+    {
+      "image": "gradient_01_hexa.png",
+      "size": [
+        900,
+        520
+      ],
+      "kind": "logo on coloured gradient",
+      "objects": 1,
+      "shape": "hexagon ring (one hexagonal hole) split by a vertical bar into two holes, plus word HEXA, 4 letters, hole in A",
+      "mask": "gradient_01_hexa_mask.png",
+      "layer_masks": [],
+      "notes": "teal to purple linear gradient at 20 degrees, near-black ink.",
+      "ink_fraction": 0.1236
+    },
+    {
+      "image": "gradient_02_bakery.png",
+      "size": [
+        760,
+        760
+      ],
+      "kind": "logo on coloured gradient",
+      "objects": 1,
+      "shape": "thin circular ring (stamp outline), handwritten word Bakery, 6 letters, holes in B (2), a, e; plus a horizontal underline bar",
+      "mask": "gradient_02_bakery_mask.png",
+      "layer_masks": [],
+      "notes": "yellow to orange radial gradient, dark brown ink.",
+      "ink_fraction": 0.1404
+    },
+    {
+      "image": "dark_01_orbit_navy.png",
+      "size": [
+        880,
+        480
+      ],
+      "kind": "light logo on dark background",
+      "objects": 1,
+      "shape": "planet disc with a tilted ring (ring passes behind the top, in front at the bottom with a dark gap), plus word ORBIT, 5 letters, holes in O, R, B (2)",
+      "mask": "dark_01_orbit_navy_mask.png",
+      "layer_masks": [],
+      "notes": "near-white ink on dark navy with slight mottling.",
+      "ink_fraction": 0.1091
+    },
+    {
+      "image": "dark_02_starcafe_red.png",
+      "size": [
+        820,
+        560
+      ],
+      "kind": "light logo on coloured background",
+      "objects": 1,
+      "shape": "five-point star above words STAR CAFE, 8 letters, holes in R, A (2)",
+      "mask": "dark_02_starcafe_red_mask.png",
+      "layer_masks": [],
+      "notes": "pale yellow ink on saturated red.",
+      "ink_fraction": 0.0972
+    },
+    {
+      "image": "photo_01_sheet_desk.jpg",
+      "size": [
+        1000,
+        750
+      ],
+      "kind": "phone photo of printed sheet",
+      "objects": 1,
+      "shape": "ring badge with two-peak mountain inside, plus word ACME, 4 letters, hole in A",
+      "mask": "photo_01_sheet_desk_mask.png",
+      "layer_masks": [],
+      "notes": "sheet in perspective on a brown desk, uneven light (dark bottom-left), soft shadow, Gaussian blur 1.3 px, noise, JPEG q35. Sheet edge and desk are background.",
+      "ink_fraction": 0.0608
+    },
+    {
+      "image": "photo_02_sign_brick.jpg",
+      "size": [
+        960,
+        720
+      ],
+      "kind": "phone photo of a sign",
+      "objects": 1,
+      "shape": "rectangular frame border of the sign (one hole), word OPEN, 4 letters, holes in O, P; right arrow",
+      "mask": "photo_02_sign_brick_mask.png",
+      "layer_masks": [],
+      "notes": "white sign with green print on a brick wall, strong perspective, vignette-style light falloff, blur 1.8 px, noise, JPEG q45. Brick wall and sign board are background; the printed frame is ink.",
+      "ink_fraction": 0.0728
+    },
+    {
+      "image": "texture_01_wood_brand.png",
+      "size": [
+        900,
+        600
+      ],
+      "kind": "logo on textured surface (wood)",
+      "objects": 1,
+      "shape": "thin circle ring around words OAK & CO (6 glyphs: O, A, K, &, C, O; holes in O, A, &(2), O) and EST 1998 (7 glyphs; holes in 9, 9, 8(2))",
+      "mask": "texture_01_wood_brand_mask.png",
+      "layer_masks": [],
+      "notes": "burnt-in brand on wood grain; ink is dark brown modulated by the grain and an uneven burn (88-100% opacity).",
+      "ink_fraction": 0.075
+    },
+    {
+      "image": "texture_02_canvas_print.png",
+      "size": [
+        860,
+        560
+      ],
+      "kind": "logo on textured surface (fabric)",
+      "objects": 1,
+      "shape": "tilted lens-shaped leaf with a slot-shaped vein cut out (one hole), plus word Loom, 4 letters, holes in o, o",
+      "mask": "texture_02_canvas_print_mask.png",
+      "layer_masks": [],
+      "notes": "screen print on natural canvas weave (7 px threads); ink lightened by thread highlights.",
+      "ink_fraction": 0.0826
+    },
+    {
+      "image": "twocolor_01_rivet_beige.png",
+      "size": [
+        900,
+        480
+      ],
+      "kind": "two-colour logo on non-white background",
+      "objects": 2,
+      "shape": "layer 1 red: ring with a solid disc in its centre (2 islands); layer 2 navy: word Rivet, 5 letters, hole in R, e; dot on i",
+      "mask": "twocolor_01_rivet_beige_mask.png",
+      "layer_masks": [
+        "twocolor_01_rivet_beige_layer1.png",
+        "twocolor_01_rivet_beige_layer2.png"
+      ],
+      "notes": "beige background (232,226,208), red mark + navy word.",
+      "ink_fraction": 0.1378
+    },
+    {
+      "image": "twocolor_02_summit_slate.png",
+      "size": [
+        860,
+        600
+      ],
+      "kind": "two-colour logo on non-white background",
+      "objects": 2,
+      "shape": "layer 1 orange: two overlapping triangles (merge into one island) with a snow-cap notch cut from the tall peak; layer 2 white: word Summit, 6 letters, dot on i",
+      "mask": "twocolor_02_summit_slate_mask.png",
+      "layer_masks": [
+        "twocolor_02_summit_slate_layer1.png",
+        "twocolor_02_summit_slate_layer2.png"
+      ],
+      "notes": "slate blue-grey background, orange mark + white word.",
+      "ink_fraction": 0.1551
+    }
+  ]
+}
