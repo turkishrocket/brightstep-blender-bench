@@ -1,0 +1,30 @@
+def setup():
+    info = rigs.build(RIG)
+    info["chains"] = chains(info)
+    rng = random.Random(zlib.crc32(("heldout1:" + CASE).encode()))
+    A = rng.choice("LR")
+    B = "R" if A == "L" else "L"
+    moved, tgts, pins = [[x.replace("{A}", A).replace("{B}", B) for x in l] for l in CASES[KIND]]
+    ch = info["chains"]
+    clips = sorted(rigs.poses())
+    ca, cb = rng.choice(clips), rng.choice(clips)
+    fa, fb = rng.randrange(len(rigs.poses()[ca])), rng.randrange(len(rigs.poses()[cb]))
+    S = rigs.retarget(info, ca, fa)
+    Tb = rigs.retarget(info, cb, fb)
+    moved_bones = [b for c in moved for b in ch[c]]
+    ends = {ch["arm.L"][-1], ch["arm.R"][-1], ch["leg.L"][-1], ch["leg.R"][-1], ch["neck"][-1]}
+    T = dict(S)
+    for b in moved_bones:
+        if b not in ends:
+            T[b] = Tb[b]
+    info.update(A=A, S=S, T=T, moved=moved, tgt_roles=tgts, pin_roles=pins,
+                moved_bones=[b for b in moved_bones if b not in ends])
+    apply_pose(info, T)
+    vt = limit_violations(info)
+    apply_pose(info, S)
+    r["truth_check"] = {"cmu_start": [ca, fa * 10], "cmu_truth": [cb, fb * 10], "violations_T": vt,
+                        "violations_S": limit_violations(info), "rig_bones": len(info["arm"].data.bones),
+                        "names": info["names"]}
+    return info
+
+

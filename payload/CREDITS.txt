@@ -1,0 +1,63 @@
+Easy Full Body IK held-out benchmark (heldout1): third-party data in this payload
+
+1. Universal Base Characters (Standard), Superhero Male / Female (bench/assets/q_ubc/), by Quaternius,
+   https://quaternius.itch.io/universal-base-characters. Licence: CC0 1.0 Universal (page, read 19 Dec 2026:
+   "Asset license: Creative Commons Zero v1.0 Universal"; License_Standard.txt inside the download).
+2. MPFB 2.0.18 (fetched in CI from extensions.blender.org, sha256 checked), MakeHuman team. Code GPL-3.0-or-later;
+   assets CC0 1.0 Universal (github.com/makehumancommunity/mpfb2 LICENSE.md section C, read 19 Dec 2026: "These
+   assets have been released under CC0 1.0 Universal.").
+3. bench/cmu02_poses.json: bone directions derived from CMU Graphics Lab Motion Capture Database, subject 02,
+   trials 05, 07, 09 (mocap.cs.cmu.edu). The data used in this project was obtained from mocap.cs.cmu.edu. The
+   database was created with funding from NSF EIA-0196217. Licence (mocap.cs.cmu.edu, read 19 Dec 2026): "This
+   dataset of motions is free for all uses." "You may include this data in commercially-sold products, but you may
+   not resell this data directly, even in converted form." Used here in a free public benchmark only.
+
+Benchmark code (bench/*.py) and Easy Full Body IK 0.0.4: GPL-3.0-or-later.
+Easy Full Body IK held-out benchmark set 2 (heldout2): third-party data in this payload. Licence pages read
+19 Dec 2026, 03:25 CET.
+
+1. KayKit Adventurers 2.0 (FREE), Knight.glb (bench/assets/kaykit/), by Kay Lousberg, www.kaylousberg.com,
+   https://kaylousberg.itch.io/kaykit-adventurers. Licence: CC0 1.0 Universal. Page: "Free for personal and
+   commercial use, no attribution required. (CC0 Licensed)" ... "These assets are CC0 so you can use them freely.
+   But please don't resell unmodified copies or claim them as your own." ... "Asset license Creative Commons Zero
+   v1.0 Universal". License.txt in the download: "License: (Creative Commons Zero, CC0)
+   http://creativecommons.org/publicdomain/zero/1.0/ This content is free to use in personal, educational and
+   commercial projects."
+2. Kenney Animated Characters (now titled "Animated Characters Protagonists", version 1.2), character-medium.glb
+   (bench/assets/kenney/), by Kenney, www.kenney.nl, https://kenney.nl/assets/animated-characters-1. Page: "CC0
+   License". License.txt in the download: "License: (Creative Commons Zero, CC0)
+   http://creativecommons.org/publicdomain/zero/1.0/ You can use this content for personal, educational, and
+   commercial purposes."
+3. MPFB 2.0.18 (fetched in CI from extensions.blender.org, sha256 c075b3e9...2dad checked), MakeHuman team, cmu_mb
+   skeleton. Code GPL-3.0-or-later; assets CC0 1.0 Universal (github.com/makehumancommunity/mpfb2 LICENSE.md
+   section C: "These assets have been released under CC0 1.0 Universal.").
+4. bench/cmu_ho2_poses.json: bone directions derived from the CMU Graphics Lab Motion Capture Database, subjects
+   15 (trials 02, 04), 86 (01, 04), 135 (01, 04), 143 (05) (mocap.cs.cmu.edu). The data used in this project was
+   obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. Licence
+   (mocap.cs.cmu.edu, read 19 Dec 2026): "This dataset of motions is free for all uses." "This data is free for use
+   in research projects. You may include this data in commercially-sold products, but you may not resell this data
+   directly, even in converted form." Used here in a free public benchmark only.
+
+Benchmark code (bench/*.py) and Easy Full Body IK 0.0.5: GPL-3.0-or-later.
+Easy Full Body IK held-out benchmark set 3 (heldout3): third-party data in this payload. Licence pages read
+19 Dec 2026, 04:45 CET.
+
+1. MPFB 2.0.18 (fetched in CI from extensions.blender.org, sha256 c075b3e9...2dad checked), MakeHuman team,
+   `default` and `default_no_toes` skeletons, three body settings. Code GPL-3.0-or-later; assets CC0 1.0 Universal
+   (github.com/makehumancommunity/mpfb2 LICENSE.md, read 19 Dec 2026: "These assets have been released under CC0
+   1.0 Universal.").
+2. bench/cmu_ho3_poses.json: bone directions derived from the CMU Graphics Lab Motion Capture Database, subjects
+   07 (trials 01, 05), 49 (02, 05), 74 (01, 03), 111 (01, 05) (mocap.cs.cmu.edu). The data used in this project was
+   obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. Licence
+   (mocap.cs.cmu.edu, read 19 Dec 2026): "This dataset of motions is free for all uses." "This data is free for use
+   in research projects. You may include this data in commercially-sold products, but you may not resell this data
+   directly, even in converted form." Used here in a free public benchmark only.
+
+Not used (licence fine, rig not new or not usable): KayKit Adventurers 2.0 Barbarian.glb (CC0; page read 19 Dec:
+"Free for personal and commercial use, no attribution required. (CC0 Licensed)"; skeleton identical to held-out 2
+Knight), Kenney Animated Characters Survivors / Blocky Characters 2.0 / Mini Characters 1 (CC0, License.txt
+"Creative Commons Zero, CC0"; Survivors = same characterMedium skeleton as held-out 2, Blocky has no skin, Mini has 7
+bones and no elbows or knees), Quaternius LowPoly Animated Knight (itch page "CC0 License"; itch file request
+refused the automated download).
+
+Benchmark code (bench/*.py) and Easy Full Body IK 0.0.6: GPL-3.0-or-later.

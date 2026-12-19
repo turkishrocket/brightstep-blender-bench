@@ -1,0 +1,293 @@
+{
+ "blender": [
+  "4.2.23",
+  "5.3.1"
+ ],
+ "os": [
+  "linux",
+  "windows",
+  "macos-arm",
+  "macos-intel"
+ ],
+ "zip": "dist/easy_full_body_ik-0.0.7.zip",
+ "timeout": 1200,
+ "job_timeout": 60,
+ "shards": 5,
+ "cases": [
+  {
+   "name": "tune__rigify_reach",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__rigify_reach.json",
+    "rigify:reach",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__rigify_upper",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__rigify_upper.json",
+    "rigify:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__rigify_step",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__rigify_step.json",
+    "rigify:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__rigify_hold",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__rigify_hold.json",
+    "rigify:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__rigify_poles",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__rigify_poles.json",
+    "rigify:poles",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__mixamo_reach",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__mixamo_reach.json",
+    "mixamo:reach",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__mixamo_upper",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__mixamo_upper.json",
+    "mixamo:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__mixamo_step",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__mixamo_step.json",
+    "mixamo:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__mixamo_hold",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__mixamo_hold.json",
+    "mixamo:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__mixamo_poles",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__mixamo_poles.json",
+    "mixamo:poles",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__arp_reach",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__arp_reach.json",
+    "arp:reach",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__arp_upper",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__arp_upper.json",
+    "arp:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__arp_step",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__arp_step.json",
+    "arp:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__arp_hold",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__arp_hold.json",
+    "arp:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__arp_poles",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__arp_poles.json",
+    "arp:poles",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__plain_reach",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__plain_reach.json",
+    "plain:reach",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__plain_upper",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__plain_upper.json",
+    "plain:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__plain_step",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__plain_step.json",
+    "plain:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__plain_hold",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__plain_hold.json",
+    "plain:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__plain_poles",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__plain_poles.json",
+    "plain:poles",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__stylized_reach",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__stylized_reach.json",
+    "stylized:reach",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__stylized_upper",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__stylized_upper.json",
+    "stylized:upper",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__stylized_step",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__stylized_step.json",
+    "stylized:step",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__stylized_hold",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__stylized_hold.json",
+    "stylized:hold",
+    "methods=ours,ikc"
+   ]
+  },
+  {
+   "name": "tune__stylized_poles",
+   "args": [
+    "--python",
+    "bench/bench_ik.py",
+    "--",
+    "{OUT}/tune__stylized_poles.json",
+    "stylized:poles",
+    "methods=ours,ikc"
+   ]
+  }
+ ]
+}
