@@ -1,0 +1,175 @@
+{
+ "blender": [
+  "4.2.23",
+  "5.3.1"
+ ],
+ "os": [
+  "linux",
+  "windows",
+  "macos-arm"
+ ],
+ "zip": "dist/easy_image_trace-0.0.10.zip",
+ "timeout": 3000,
+ "job_timeout": 90,
+ "shards": 7,
+ "cases": [
+  {
+   "name": "t0",
+   "args": [
+    "--python",
+    "q10/q10.py",
+    "--",
+    "{OUT}/t0.json",
+    "tuning",
+    "0,1,2,3,4"
+   ]
+  },
+  {
+   "name": "t1",
+   "args": [
+    "--python",
+    "q10/q10.py",
+    "--",
+    "{OUT}/t1.json",
+    "tuning",
+    "5,6,7,8,9"
+   ]
+  },
+  {
+   "name": "t2",
+   "args": [
+    "--python",
+    "q10/q10.py",
+    "--",
+    "{OUT}/t2.json",
+    "tuning",
+    "10,11,12,13,14"
+   ]
+  },
+  {
+   "name": "t3",
+   "args": [
+    "--python",
+    "q10/q10.py",
+    "--",
+    "{OUT}/t3.json",
+    "tuning",
+    "15,16,17,18,19"
+   ]
+  },
+  {
+   "name": "m1a",
+   "args": [
+    "--python",
+    "q10/q10.py",
+    "--",
+    "{OUT}/m1a.json",
+    "dir",
+    "m1:0-6"
+   ]
+  },
+  {
+   "name": "m1b",
+   "args": [
+    "--python",
+    "q10/q10.py",
+    "--",
+    "{OUT}/m1b.json",
+    "dir",
+    "m1:6-12"
+   ]
+  },
+  {
+   "name": "hoa",
+   "args": [
+    "--python",
+    "q10/q10.py",
+    "--",
+    "{OUT}/hoa.json",
+    "dir",
+    "ho:0-7"
+   ]
+  },
+  {
+   "name": "hob",
+   "args": [
+    "--python",
+    "q10/q10.py",
+    "--",
+    "{OUT}/hob.json",
+    "dir",
+    "ho:7-14"
+   ]
+  },
+  {
+   "name": "own",
+   "args": [
+    "--python",
+    "q10/q10.py",
+    "--",
+    "{OUT}/own.json",
+    "own",
+    "x"
+   ]
+  },
+  {
+   "name": "id1",
+   "args": [
+    "--python",
+    "q10/ident.py",
+    "--",
+    "{OUT}/id1.json",
+    "old/easy_image_trace-0.0.8.zip",
+    "dist/easy_image_trace-0.0.10.zip",
+    "tuning",
+    "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19"
+   ]
+  },
+  {
+   "name": "id2",
+   "args": [
+    "--python",
+    "q10/ident.py",
+    "--",
+    "{OUT}/id2.json",
+    "old/easy_image_trace-0.0.8.zip",
+    "dist/easy_image_trace-0.0.10.zip",
+    "dir",
+    "m1",
+    "dir",
+    "ho",
+    "own",
+    "x"
+   ]
+  },
+  {
+   "name": "qa7",
+   "args": [
+    "--python",
+    "qa6/qa7.py",
+    "--",
+    "{OUT}/qa7.json",
+    "{OUT}/qa7_ov"
+   ]
+  },
+  {
+   "name": "q10x",
+   "args": [
+    "--python",
+    "q10/q10x.py",
+    "--",
+    "{OUT}/q10x.json"
+   ]
+  },
+  {
+   "name": "nonet",
+   "args": [
+    "--python",
+    "q10/nonet_ci.py",
+    "--",
+    "{OUT}/nonet",
+    "dist/easy_image_trace-0.0.10.zip"
+   ]
+  }
+ ]
+}

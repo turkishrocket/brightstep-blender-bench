@@ -1,0 +1,231 @@
+{
+  "set": "heldout-messy2",
+  "mask_rule": "ink pixel = intended ink coverage >= 0.5 (255 in mask PNG)",
+  "pass_bar": ">= 12 of 14 right at defaults AND both plain_ controls right AND both frame_ images right",
+  "images": [
+    {
+      "image": "plain_01_gear_forge.png",
+      "size": [
+        1000,
+        480
+      ],
+      "kind": "plain black-on-white logo (control)",
+      "objects": 1,
+      "shape": "8-tooth gear with round centre hole, plus word Forge, 5 letters, holes in o, g (g has bowl hole), e",
+      "mask": "plain_01_gear_forge_mask.png",
+      "layer_masks": [],
+      "notes": "clean black on pure white, antialiased, no noise.",
+      "control": true,
+      "must_pass": true,
+      "ink_fraction": 0.1765
+    },
+    {
+      "image": "plain_02_shield_harbor.png",
+      "size": [
+        640,
+        720
+      ],
+      "kind": "plain black-on-white logo (control)",
+      "objects": 1,
+      "shape": "shield outline (one hole) with a lightning bolt island inside, plus serif word Harbor, 6 letters, holes in a, b, o",
+      "mask": "plain_02_shield_harbor_mask.png",
+      "layer_masks": [],
+      "notes": "clean near-black on pure white, antialiased, no noise.",
+      "control": true,
+      "must_pass": true,
+      "ink_fraction": 0.1374
+    },
+    {
+      "image": "frame_01_volt_border.png",
+      "size": [
+        800,
+        600
+      ],
+      "kind": "logo inside a dark frame touching the image edge",
+      "objects": 1,
+      "shape": "34 px black rectangular border flush with all four image edges (one big hole), lightning bolt, word VOLT, 4 letters, hole in O",
+      "mask": "frame_01_volt_border_mask.png",
+      "layer_masks": [],
+      "notes": "the border is part of the design and is INK (RULE.md). Off-white paper with faint noise inside.",
+      "control": false,
+      "must_pass": true,
+      "ink_fraction": 0.2741
+    },
+    {
+      "image": "frame_02_nest_cropped.png",
+      "size": [
+        900,
+        560
+      ],
+      "kind": "logo inside a dark frame touching the image edge",
+      "objects": 1,
+      "shape": "navy rounded frame band cut off by left, top and bottom image edges (right side and corners visible), thin inner rounded rule (one hole), house with door notch and window hole, words Nest & Co",
+      "mask": "frame_02_nest_cropped_mask.png",
+      "layer_masks": [],
+      "notes": "frame band and inner rule are part of the design and are INK (RULE.md). Cream paper, navy ink.",
+      "control": false,
+      "must_pass": true,
+      "ink_fraction": 0.1355
+    },
+    {
+      "image": "scan_01_aqua_leftshadow.png",
+      "size": [
+        1000,
+        700
+      ],
+      "kind": "scan with dark scanner shadow along an edge",
+      "objects": 1,
+      "shape": "water drop with a wavy cut-out (one hole), plus word AQUA, 4 letters, holes in Q, A, A",
+      "mask": "scan_01_aqua_leftshadow_mask.png",
+      "layer_masks": [],
+      "notes": "grey paper scan; dark shadow along the whole left edge (near ink darkness at x=0, fading over ~200 px), mild vignette, noise, blur 0.6. Shadow is background.",
+      "control": false,
+      "must_pass": false,
+      "ink_fraction": 0.0994
+    },
+    {
+      "image": "scan_02_keystone_topright.png",
+      "size": [
+        900,
+        900
+      ],
+      "kind": "scan with dark scanner shadow along an edge",
+      "objects": 1,
+      "shape": "key (ring head with round hole, shaft, two bits) plus serif word Keystone, 8 letters, holes in e, o, e; whole sheet rotated 1.5 deg",
+      "mask": "scan_02_keystone_topright_mask.png",
+      "layer_masks": [],
+      "notes": "grey paper scan; dark shadows along top and right edges (near black in the top-right corner), mild vignette, noise, blur 0.7. Shadows are background.",
+      "control": false,
+      "must_pass": false,
+      "ink_fraction": 0.0559
+    },
+    {
+      "image": "colour_01_skyline_sunset.png",
+      "size": [
+        960,
+        540
+      ],
+      "kind": "logo on coloured gradient",
+      "objects": 1,
+      "shape": "cloud (one island, no holes) plus brush-script word Skyline, 7 letters, hole in e",
+      "mask": "colour_01_skyline_sunset_mask.png",
+      "layer_masks": [],
+      "notes": "yellow-to-pink diagonal gradient, deep navy ink, faint noise.",
+      "control": false,
+      "must_pass": false,
+      "ink_fraction": 0.1286
+    },
+    {
+      "image": "colour_02_kindly_mint.png",
+      "size": [
+        760,
+        760
+      ],
+      "kind": "logo on coloured gradient",
+      "objects": 1,
+      "shape": "ring (one hole) with a heart island inside, plus word Kindly, 6 letters, hole in d",
+      "mask": "colour_02_kindly_mint_mask.png",
+      "layer_masks": [],
+      "notes": "mint-to-blue radial gradient with soft blotches, dark red ink.",
+      "control": false,
+      "must_pass": false,
+      "ink_fraction": 0.1302
+    },
+    {
+      "image": "dark_01_luna_charcoal.png",
+      "size": [
+        900,
+        500
+      ],
+      "kind": "light logo on dark background",
+      "objects": 1,
+      "shape": "crescent moon plus three small dots, plus word LUNA, 4 letters, hole in A",
+      "mask": "dark_01_luna_charcoal_mask.png",
+      "layer_masks": [],
+      "notes": "charcoal background with vignette and noise; cream ink is the logo.",
+      "control": false,
+      "must_pass": false,
+      "ink_fraction": 0.1197
+    },
+    {
+      "image": "dark_02_pine_forest.png",
+      "size": [
+        700,
+        700
+      ],
+      "kind": "light logo on dark background",
+      "objects": 1,
+      "shape": "pine tree (three stacked triangles and trunk, one island) plus word PINE, 4 letters, hole in P",
+      "mask": "dark_02_pine_forest_mask.png",
+      "layer_masks": [],
+      "notes": "deep green blotchy background; white ink is the logo.",
+      "control": false,
+      "must_pass": false,
+      "ink_fraction": 0.1784
+    },
+    {
+      "image": "photo_01_paws_table.jpg",
+      "size": [
+        1100,
+        800
+      ],
+      "kind": "phone photo of printed sheet",
+      "objects": 1,
+      "shape": "paw print (pad plus four toes, five islands) plus word PAWS, 4 letters, holes in P, A",
+      "mask": "photo_01_paws_table_mask.png",
+      "layer_masks": [],
+      "notes": "white sheet in perspective on a grey laminate table with grain, uneven light, soft shadow top-right, noise, Gaussian blur 1.6 px, JPEG q42. Sheet edge and table are background.",
+      "control": false,
+      "must_pass": false,
+      "ink_fraction": 0.0835
+    },
+    {
+      "image": "photo_02_cafe_sign.jpg",
+      "size": [
+        1000,
+        760
+      ],
+      "kind": "phone photo of a sign",
+      "objects": 1,
+      "shape": "coffee cup with handle hole and a separate saucer bar, plus word CAFE, 4 letters, hole in A",
+      "mask": "photo_02_cafe_sign_mask.png",
+      "layer_masks": [],
+      "notes": "light metal sign with four dark screw heads in the corners, on a concrete wall with dark panel seams, perspective, uneven light, noise, blur 1.2 px, JPEG q30. Sign board, screws, wall and seams are background.",
+      "control": false,
+      "must_pass": false,
+      "ink_fraction": 0.0432
+    },
+    {
+      "image": "tiny_01_vault_header.png",
+      "size": [
+        200,
+        72
+      ],
+      "kind": "tiny screenshot logo",
+      "objects": 1,
+      "shape": "small shield outline with bolt inside plus word Vault, 5 letters, hole in a",
+      "mask": "tiny_01_vault_header_mask.png",
+      "layer_masks": [],
+      "notes": "200x72 crop of a light web header: 1 px grey bottom border and grey hamburger menu at right are UI chrome (background). Native antialiased render, PNG.",
+      "control": false,
+      "must_pass": false,
+      "ink_fraction": 0.1485
+    },
+    {
+      "image": "tiny_02_mira_downscaled.png",
+      "size": [
+        240,
+        96
+      ],
+      "kind": "tiny screenshot logo",
+      "objects": 1,
+      "shape": "heart plus word Mira, 4 letters (dot on i, hole in a)",
+      "mask": "tiny_02_mira_downscaled_mask.png",
+      "layer_masks": [],
+      "notes": "240x96 logo downscaled 4x with Lanczos, dark purple on white, JPEG q50 artefacts, saved as PNG.",
+      "control": false,
+      "must_pass": false,
+      "ink_fraction": 0.1989
+    }
+  ]
+}
