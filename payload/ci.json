@@ -1,0 +1,247 @@
+{
+ "blender": [
+  "4.2.23",
+  "5.3.1"
+ ],
+ "os": [
+  "linux",
+  "windows"
+ ],
+ "zip": "dist/easy_mocap_cleanup-0.0.2.zip",
+ "timeout": 1500,
+ "job_timeout": 50,
+ "shards": 7,
+ "cases": [
+  {
+   "name": "metric_walk",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_walk.json",
+    "metric:walk",
+    "base=1"
+   ]
+  },
+  {
+   "name": "metric_walk_fast",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_walk_fast.json",
+    "metric:walk_fast",
+    "base=1"
+   ]
+  },
+  {
+   "name": "metric_run",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_run.json",
+    "metric:run",
+    "base=1"
+   ]
+  },
+  {
+   "name": "metric_walk_back",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_walk_back.json",
+    "metric:walk_back",
+    "base=1"
+   ]
+  },
+  {
+   "name": "metric_turn",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_turn.json",
+    "metric:turn",
+    "base=1"
+   ]
+  },
+  {
+   "name": "metric_sidestep",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_sidestep.json",
+    "metric:sidestep",
+    "base=1"
+   ]
+  },
+  {
+   "name": "metric_jump",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_jump.json",
+    "metric:jump",
+    "base=1"
+   ]
+  },
+  {
+   "name": "metric_idle",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_idle.json",
+    "metric:idle",
+    "base=1"
+   ]
+  },
+  {
+   "name": "metric_dance",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_dance.json",
+    "metric:dance",
+    "base=1"
+   ]
+  },
+  {
+   "name": "metric_stop_start",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_stop_start.json",
+    "metric:stop_start",
+    "base=1"
+   ]
+  },
+  {
+   "name": "mixamo_walk",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_walk.json",
+    "mixamo:walk",
+    "base=1"
+   ]
+  },
+  {
+   "name": "mixamo_walk_fast",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_walk_fast.json",
+    "mixamo:walk_fast",
+    "base=1"
+   ]
+  },
+  {
+   "name": "mixamo_run",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_run.json",
+    "mixamo:run",
+    "base=1"
+   ]
+  },
+  {
+   "name": "mixamo_walk_back",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_walk_back.json",
+    "mixamo:walk_back",
+    "base=1"
+   ]
+  },
+  {
+   "name": "mixamo_turn",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_turn.json",
+    "mixamo:turn",
+    "base=1"
+   ]
+  },
+  {
+   "name": "mixamo_sidestep",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_sidestep.json",
+    "mixamo:sidestep",
+    "base=1"
+   ]
+  },
+  {
+   "name": "mixamo_jump",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_jump.json",
+    "mixamo:jump",
+    "base=1"
+   ]
+  },
+  {
+   "name": "mixamo_idle",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_idle.json",
+    "mixamo:idle",
+    "base=1"
+   ]
+  },
+  {
+   "name": "mixamo_dance",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_dance.json",
+    "mixamo:dance",
+    "base=1"
+   ]
+  },
+  {
+   "name": "mixamo_stop_start",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/mixamo_stop_start.json",
+    "mixamo:stop_start",
+    "base=1"
+   ]
+  },
+  {
+   "name": "metric_speed",
+   "args": [
+    "--python",
+    "bench/bench_mc.py",
+    "--",
+    "{OUT}/metric_speed.json",
+    "metric:speed",
+    "base=1"
+   ]
+  }
+ ]
+}
