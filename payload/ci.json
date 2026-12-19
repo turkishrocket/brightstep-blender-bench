@@ -1,0 +1,247 @@
+{
+ "blender": [
+  "4.2.23",
+  "5.3.1"
+ ],
+ "os": [
+  "linux"
+ ],
+ "zip": "dist/easy_impostors.zip",
+ "timeout": 1800,
+ "job_timeout": 90,
+ "shards": 10,
+ "cases": [
+  {
+   "name": "mat",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/mat.json",
+    "0",
+    "8",
+    "mat"
+   ]
+  },
+  {
+   "name": "m00",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m00.json",
+    "0",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m01",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m01.json",
+    "1",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m02",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m02.json",
+    "2",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m03",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m03.json",
+    "3",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m04",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m04.json",
+    "4",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m05",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m05.json",
+    "5",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m06",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m06.json",
+    "6",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m07",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m07.json",
+    "7",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m08",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m08.json",
+    "8",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m09",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m09.json",
+    "9",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m10",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m10.json",
+    "10",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m11",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m11.json",
+    "11",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m12",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m12.json",
+    "12",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m13",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m13.json",
+    "13",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m14",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m14.json",
+    "14",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m15",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m15.json",
+    "15",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m16",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m16.json",
+    "16",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m17",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m17.json",
+    "17",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m18",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m18.json",
+    "18",
+    "12,8"
+   ]
+  },
+  {
+   "name": "m19",
+   "args": [
+    "--python",
+    "b/bench.py",
+    "--",
+    "{OUT}/m19.json",
+    "19",
+    "12,8"
+   ]
+  }
+ ]
+}
