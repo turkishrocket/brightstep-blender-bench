@@ -1,0 +1,47 @@
+{
+ "blender": [
+  "4.2.23",
+  "5.3.1"
+ ],
+ "os": [
+  "linux"
+ ],
+ "shards": 3,
+ "timeout": 1400,
+ "job_timeout": 90,
+ "cases": [
+  {
+   "name": "selftest-01",
+   "args": [
+    "--python",
+    "benchmark/harness_v5.py",
+    "--",
+    "selftest",
+    "1",
+    "{OUT}/selftest-01.json"
+   ]
+  },
+  {
+   "name": "easyclouds-01",
+   "args": [
+    "--python",
+    "benchmark/harness_v5.py",
+    "--",
+    "easyclouds",
+    "1",
+    "{OUT}/easyclouds-01.json"
+   ]
+  },
+  {
+   "name": "easyclouds-14",
+   "args": [
+    "--python",
+    "benchmark/harness_v5.py",
+    "--",
+    "easyclouds",
+    "14",
+    "{OUT}/easyclouds-14.json"
+   ]
+  }
+ ]
+}
