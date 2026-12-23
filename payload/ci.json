@@ -1,0 +1,234 @@
+{
+ "blender": [
+  "4.2.23",
+  "5.3.1"
+ ],
+ "os": [
+  "linux"
+ ],
+ "shards": 10,
+ "timeout": 1700,
+ "job_timeout": 60,
+ "cases": [
+  {
+   "name": "ideal-01",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal",
+    "1",
+    "{OUT}/ideal-01.json"
+   ]
+  },
+  {
+   "name": "ideal-02",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal",
+    "2",
+    "{OUT}/ideal-02.json"
+   ]
+  },
+  {
+   "name": "ideal-03",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal",
+    "3",
+    "{OUT}/ideal-03.json"
+   ]
+  },
+  {
+   "name": "ideal-04",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal",
+    "4",
+    "{OUT}/ideal-04.json"
+   ]
+  },
+  {
+   "name": "ideal-05",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal",
+    "5",
+    "{OUT}/ideal-05.json"
+   ]
+  },
+  {
+   "name": "ideal-06",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal",
+    "6",
+    "{OUT}/ideal-06.json"
+   ]
+  },
+  {
+   "name": "ideal-07",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal",
+    "7",
+    "{OUT}/ideal-07.json"
+   ]
+  },
+  {
+   "name": "ideal-08",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal",
+    "8",
+    "{OUT}/ideal-08.json"
+   ]
+  },
+  {
+   "name": "ideal-09",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal",
+    "9",
+    "{OUT}/ideal-09.json"
+   ]
+  },
+  {
+   "name": "ideal-10",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal",
+    "10",
+    "{OUT}/ideal-10.json"
+   ]
+  },
+  {
+   "name": "ideal-11",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal",
+    "11",
+    "{OUT}/ideal-11.json"
+   ]
+  },
+  {
+   "name": "ideal-12",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal",
+    "12",
+    "{OUT}/ideal-12.json"
+   ]
+  },
+  {
+   "name": "ideal-f32-11",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal:f32",
+    "11",
+    "{OUT}/ideal-f32-11.json"
+   ]
+  },
+  {
+   "name": "ideal-nocommit-08",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal:nocommit",
+    "8",
+    "{OUT}/ideal-nocommit-08.json"
+   ]
+  },
+  {
+   "name": "ideal-sq-07",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal:sq",
+    "7",
+    "{OUT}/ideal-sq-07.json"
+   ]
+  },
+  {
+   "name": "ideal-solo1-08",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal:solo1",
+    "8",
+    "{OUT}/ideal-solo1-08.json"
+   ]
+  },
+  {
+   "name": "ideal-erase_all-10",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal:erase_all",
+    "10",
+    "{OUT}/ideal-erase_all-10.json"
+   ]
+  },
+  {
+   "name": "ideal-mrlevel-04",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal:mrlevel",
+    "4",
+    "{OUT}/ideal-mrlevel-04.json"
+   ]
+  },
+  {
+   "name": "ideal-mrlevel-05",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal:mrlevel",
+    "5",
+    "{OUT}/ideal-mrlevel-05.json"
+   ]
+  },
+  {
+   "name": "ideal-noundo-12",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "ideal:noundo",
+    "12",
+    "{OUT}/ideal-noundo-12.json"
+   ]
+  }
+ ]
+}

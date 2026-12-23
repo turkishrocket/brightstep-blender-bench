@@ -1,0 +1,127 @@
+{
+ "note": "M20, built by harness_build.py (procedural; Ruling R1 2026-12-23). sha256 = float32 vertex positions of the built base mesh (top level for multires is not hashed), filled by the self-test run.",
+ "meshes": {
+  "plain_50k": {
+   "kind": "uv",
+   "segments": 224,
+   "rings": 224,
+   "sha256": null
+  },
+  "plain_200k": {
+   "kind": "uv",
+   "segments": 448,
+   "rings": 448,
+   "sha256": null
+  },
+  "plain_1m": {
+   "kind": "uv",
+   "segments": 1000,
+   "rings": 1000,
+   "sha256": null
+  },
+  "mr_l2": {
+   "kind": "uv",
+   "segments": 32,
+   "rings": 32,
+   "multires": 2,
+   "sha256": null
+  },
+  "mr_l4": {
+   "kind": "uv",
+   "segments": 64,
+   "rings": 64,
+   "multires": 4,
+   "sha256": null
+  },
+  "mr_l6": {
+   "kind": "uv",
+   "segments": 32,
+   "rings": 32,
+   "multires": 6,
+   "sha256": null
+  },
+  "plain_cube_100k": {
+   "kind": "cube",
+   "cuts": 128,
+   "sha256": null
+  },
+  "plain_cube_300k": {
+   "kind": "cube",
+   "cuts": 224,
+   "sha256": null
+  },
+  "plain_ico_160k": {
+   "kind": "ico",
+   "subdiv": 7,
+   "sha256": null
+  },
+  "plain_ico_650k": {
+   "kind": "ico",
+   "subdiv": 8,
+   "sha256": null
+  },
+  "plain_torus_60k": {
+   "kind": "torus",
+   "major": 384,
+   "minor": 160,
+   "sha256": null
+  },
+  "plain_torus_500k": {
+   "kind": "torus",
+   "major": 1024,
+   "minor": 480,
+   "sha256": null
+  },
+  "mr_cube_l3": {
+   "kind": "cube",
+   "cuts": 16,
+   "multires": 3,
+   "sha256": null
+  },
+  "mr_cube_l5": {
+   "kind": "cube",
+   "cuts": 16,
+   "multires": 5,
+   "sha256": null
+  },
+  "mr_torus_l3": {
+   "kind": "torus",
+   "major": 48,
+   "minor": 24,
+   "multires": 3,
+   "sha256": null
+  },
+  "mr_torus_l5": {
+   "kind": "torus",
+   "major": 48,
+   "minor": 24,
+   "multires": 5,
+   "sha256": null
+  },
+  "mr_uv_l3": {
+   "kind": "uv",
+   "segments": 48,
+   "rings": 48,
+   "multires": 3,
+   "sha256": null
+  },
+  "mr_uv_l5": {
+   "kind": "uv",
+   "segments": 48,
+   "rings": 48,
+   "multires": 5,
+   "sha256": null
+  },
+  "plain_uv_400k": {
+   "kind": "uv",
+   "segments": 632,
+   "rings": 632,
+   "sha256": null
+  },
+  "plain_cube_700k": {
+   "kind": "cube",
+   "cuts": 340,
+   "sha256": null
+  }
+ }
+}
