@@ -1,0 +1,234 @@
+{
+ "blender": [
+  "4.2.23",
+  "5.3.1"
+ ],
+ "os": [
+  "linux"
+ ],
+ "shards": 6,
+ "timeout": 1500,
+ "job_timeout": 60,
+ "cases": [
+  {
+   "name": "s01",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "1",
+    "{OUT}/s01.json"
+   ]
+  },
+  {
+   "name": "s02",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "2",
+    "{OUT}/s02.json"
+   ]
+  },
+  {
+   "name": "s03",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "3",
+    "{OUT}/s03.json"
+   ]
+  },
+  {
+   "name": "s04",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "4",
+    "{OUT}/s04.json"
+   ]
+  },
+  {
+   "name": "s05",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "5",
+    "{OUT}/s05.json"
+   ]
+  },
+  {
+   "name": "s06",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "6",
+    "{OUT}/s06.json"
+   ]
+  },
+  {
+   "name": "s07",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "7",
+    "{OUT}/s07.json"
+   ]
+  },
+  {
+   "name": "s08",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "8",
+    "{OUT}/s08.json"
+   ]
+  },
+  {
+   "name": "s09",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "9",
+    "{OUT}/s09.json"
+   ]
+  },
+  {
+   "name": "s10",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "10",
+    "{OUT}/s10.json"
+   ]
+  },
+  {
+   "name": "s11",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "11",
+    "{OUT}/s11.json"
+   ]
+  },
+  {
+   "name": "s12",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "12",
+    "{OUT}/s12.json"
+   ]
+  },
+  {
+   "name": "s13",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "13",
+    "{OUT}/s13.json"
+   ]
+  },
+  {
+   "name": "s14",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "14",
+    "{OUT}/s14.json"
+   ]
+  },
+  {
+   "name": "s15",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "15",
+    "{OUT}/s15.json"
+   ]
+  },
+  {
+   "name": "s16",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "16",
+    "{OUT}/s16.json"
+   ]
+  },
+  {
+   "name": "s17",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "17",
+    "{OUT}/s17.json"
+   ]
+  },
+  {
+   "name": "s18",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "18",
+    "{OUT}/s18.json"
+   ]
+  },
+  {
+   "name": "s19",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "19",
+    "{OUT}/s19.json"
+   ]
+  },
+  {
+   "name": "s20",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "20",
+    "{OUT}/s20.json"
+   ]
+  }
+ ]
+}
