@@ -1,0 +1,68 @@
+{
+ "blender": [
+  "4.2.23",
+  "5.3.1"
+ ],
+ "os": [
+  "macos-arm"
+ ],
+ "zip": "dist/easy_ivy-0.0.2.zip",
+ "shards": 1,
+ "timeout": 1500,
+ "job_timeout": 45,
+ "cases": [
+  {
+   "name": "o01",
+   "args": [
+    "--python",
+    "benchmark/bench_ivy.py",
+    "--",
+    "ours",
+    "1",
+    "{OUT}/o01.json"
+   ]
+  },
+  {
+   "name": "o06",
+   "args": [
+    "--python",
+    "benchmark/bench_ivy.py",
+    "--",
+    "ours",
+    "6",
+    "{OUT}/o06.json"
+   ]
+  },
+  {
+   "name": "o13",
+   "args": [
+    "--python",
+    "benchmark/bench_ivy.py",
+    "--",
+    "ours",
+    "13",
+    "{OUT}/o13.json"
+   ]
+  },
+  {
+   "name": "o16",
+   "args": [
+    "--python",
+    "benchmark/bench_ivy.py",
+    "--",
+    "ours",
+    "16",
+    "{OUT}/o16.json"
+   ]
+  },
+  {
+   "name": "validate",
+   "args": [
+    "--command",
+    "extension",
+    "validate",
+    "dist/easy_ivy-0.0.2.zip"
+   ]
+  }
+ ]
+}

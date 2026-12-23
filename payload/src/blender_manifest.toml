@@ -1,0 +1,26 @@
+schema_version = "1.0.0"
+
+id = "easy_ivy"
+version = "0.0.2"
+name = "Easy Ivy"
+tagline = "Ivy that grows on any surface, also on large buildings"
+maintainer = "Brightstep Tech Inc."
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+copyright = [
+  "2026 Brightstep Tech Inc.",
+]
+
+tags = ["Add Mesh", "Modeling"]
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "/.git/",
+  "/*.zip",
+]
