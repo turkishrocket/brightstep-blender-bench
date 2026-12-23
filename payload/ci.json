@@ -1,0 +1,234 @@
+{
+ "blender": [
+  "4.2.23",
+  "5.3.1"
+ ],
+ "os": [
+  "linux"
+ ],
+ "shards": 10,
+ "timeout": 3000,
+ "job_timeout": 90,
+ "cases": [
+  {
+   "name": "world-01",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "world",
+    "1",
+    "{OUT}/world-01.json"
+   ]
+  },
+  {
+   "name": "world-04",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "world",
+    "4",
+    "{OUT}/world-04.json"
+   ]
+  },
+  {
+   "name": "world-11",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "world",
+    "11",
+    "{OUT}/world-11.json"
+   ]
+  },
+  {
+   "name": "world-e-01",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "world-e",
+    "1",
+    "{OUT}/world-e-01.json"
+   ]
+  },
+  {
+   "name": "setside-01",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "setside",
+    "1",
+    "{OUT}/setside-01.json"
+   ]
+  },
+  {
+   "name": "mut-h-01",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "mut-h",
+    "1",
+    "{OUT}/mut-h-01.json"
+   ]
+  },
+  {
+   "name": "mut-rot-01",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "mut-rot",
+    "1",
+    "{OUT}/mut-rot-01.json"
+   ]
+  },
+  {
+   "name": "mut-sun-01",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "mut-sun",
+    "1",
+    "{OUT}/mut-sun-01.json"
+   ]
+  },
+  {
+   "name": "mut-mask-01",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "mut-mask",
+    "1",
+    "{OUT}/mut-mask-01.json"
+   ]
+  },
+  {
+   "name": "mut-shadow-01",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "mut-shadow",
+    "1",
+    "{OUT}/mut-shadow-01.json"
+   ]
+  },
+  {
+   "name": "selftest-01",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "1",
+    "{OUT}/selftest-01.json"
+   ]
+  },
+  {
+   "name": "selftest-02",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "2",
+    "{OUT}/selftest-02.json"
+   ]
+  },
+  {
+   "name": "selftest-03",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "3",
+    "{OUT}/selftest-03.json"
+   ]
+  },
+  {
+   "name": "selftest-04",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "4",
+    "{OUT}/selftest-04.json"
+   ]
+  },
+  {
+   "name": "selftest-05",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "5",
+    "{OUT}/selftest-05.json"
+   ]
+  },
+  {
+   "name": "selftest-06",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "6",
+    "{OUT}/selftest-06.json"
+   ]
+  },
+  {
+   "name": "selftest-07",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "7",
+    "{OUT}/selftest-07.json"
+   ]
+  },
+  {
+   "name": "selftest-08",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "8",
+    "{OUT}/selftest-08.json"
+   ]
+  },
+  {
+   "name": "selftest-09",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "9",
+    "{OUT}/selftest-09.json"
+   ]
+  },
+  {
+   "name": "selftest-10",
+   "args": [
+    "--python",
+    "benchmark/harness_run.py",
+    "--",
+    "selftest",
+    "10",
+    "{OUT}/selftest-10.json"
+   ]
+  }
+ ]
+}

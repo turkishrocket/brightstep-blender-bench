@@ -1,0 +1,591 @@
+{
+ "note": "slot 76 H20; synthetic built by synth_hdri.py (numpy, analytic); Poly Haven 2k .hdr, CC0, pinned sha256; picked 23 Dec 09:58 CET: most-downloaded per Poly Haven category (outdoor+clear+natural light, no night; outdoor+overcast; studio), no puresky",
+ "width": 4096,
+ "height": 2048,
+ "radius": 50.0,
+ "sun_E": 4.0,
+ "sun_radius_deg": 0.25,
+ "cameras": [
+  {
+   "lens": 35,
+   "loc": [
+    4,
+    -6,
+    1.6
+   ],
+   "target": [
+    0,
+    0,
+    0.5
+   ]
+  },
+  {
+   "lens": 50,
+   "loc": [
+    2,
+    -3,
+    0.4
+   ],
+   "target": [
+    0,
+    0,
+    0.4
+   ]
+  },
+  {
+   "lens": 24,
+   "loc": [
+    0,
+    -8,
+    8
+   ],
+   "target": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "res": [
+  960,
+  540
+ ],
+ "cube": {
+  "center": [
+   0,
+   0,
+   0.5
+  ],
+  "size": 1.0
+ },
+ "cases": [
+  {
+   "id": 1,
+   "kind": "synthetic",
+   "name": "S1",
+   "h": 1.2,
+   "sun": {
+    "elev": 15,
+    "azim": 30
+   },
+   "markers": [
+    [
+     1.077,
+     1.685
+    ],
+    [
+     -0.423,
+     3.834
+    ],
+    [
+     -1.789,
+     5.427
+    ],
+    [
+     3.411,
+     6.76
+    ],
+    [
+     2.58,
+     9.069
+    ],
+    [
+     6.33,
+     9.343
+    ],
+    [
+     -4.37,
+     12.395
+    ],
+    [
+     2.369,
+     14.812
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "kind": "synthetic",
+   "name": "S2",
+   "h": 1.7,
+   "sun": {
+    "elev": 25,
+    "azim": -60
+   },
+   "markers": [
+    [
+     -0.657,
+     1.889
+    ],
+    [
+     1.523,
+     3.544
+    ],
+    [
+     -2.405,
+     5.184
+    ],
+    [
+     -1.344,
+     7.451
+    ],
+    [
+     2.551,
+     9.077
+    ],
+    [
+     1.726,
+     11.153
+    ],
+    [
+     -4.113,
+     12.483
+    ],
+    [
+     -0.185,
+     14.999
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "kind": "synthetic",
+   "name": "S3",
+   "h": 2.5,
+   "sun": {
+    "elev": 35,
+    "azim": 120
+   },
+   "markers": [
+    [
+     -0.354,
+     1.968
+    ],
+    [
+     -1.799,
+     3.412
+    ],
+    [
+     -0.555,
+     5.687
+    ],
+    [
+     3.625,
+     6.647
+    ],
+    [
+     -3.384,
+     8.8
+    ],
+    [
+     -5.87,
+     9.639
+    ],
+    [
+     3.846,
+     12.567
+    ],
+    [
+     8.407,
+     12.423
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "kind": "synthetic",
+   "name": "S4",
+   "h": 1.2,
+   "sun": {
+    "elev": 45,
+    "azim": 200
+   },
+   "markers": [
+    [
+     0.564,
+     1.919
+    ],
+    [
+     -0.911,
+     3.748
+    ],
+    [
+     1.318,
+     5.56
+    ],
+    [
+     2.315,
+     7.209
+    ],
+    [
+     -4.818,
+     8.104
+    ],
+    [
+     -3.761,
+     10.641
+    ],
+    [
+     2.577,
+     12.888
+    ],
+    [
+     -5.827,
+     13.822
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "kind": "synthetic",
+   "name": "S5",
+   "h": 1.7,
+   "sun": {
+    "elev": 55,
+    "azim": 75
+   },
+   "markers": [
+    [
+     -0.036,
+     2.0
+    ],
+    [
+     0.933,
+     3.743
+    ],
+    [
+     3.266,
+     4.689
+    ],
+    [
+     0.24,
+     7.568
+    ],
+    [
+     -0.991,
+     9.376
+    ],
+    [
+     4.628,
+     10.293
+    ],
+    [
+     -4.464,
+     12.362
+    ],
+    [
+     6.924,
+     13.307
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "kind": "synthetic",
+   "name": "S6",
+   "h": 2.5,
+   "sun": {
+    "elev": 70,
+    "azim": -150
+   },
+   "markers": [
+    [
+     -0.733,
+     1.861
+    ],
+    [
+     -1.276,
+     3.64
+    ],
+    [
+     2.451,
+     5.162
+    ],
+    [
+     -1.623,
+     7.395
+    ],
+    [
+     -1.803,
+     9.255
+    ],
+    [
+     4.085,
+     10.52
+    ],
+    [
+     2.023,
+     12.986
+    ],
+    [
+     4.894,
+     14.179
+    ]
+   ]
+  },
+  {
+   "id": 7,
+   "kind": "synthetic",
+   "name": "S7",
+   "h": 1.2,
+   "sun": null,
+   "markers": [
+    [
+     -0.245,
+     1.985
+    ],
+    [
+     2.129,
+     3.216
+    ],
+    [
+     2.669,
+     5.053
+    ],
+    [
+     -2.161,
+     7.256
+    ],
+    [
+     3.013,
+     8.934
+    ],
+    [
+     6.27,
+     9.384
+    ],
+    [
+     3.079,
+     12.777
+    ],
+    [
+     6.179,
+     13.668
+    ]
+   ]
+  },
+  {
+   "id": 8,
+   "kind": "synthetic",
+   "name": "S8",
+   "h": 1.7,
+   "sun": null,
+   "markers": [
+    [
+     0.12,
+     1.996
+    ],
+    [
+     0.95,
+     3.738
+    ],
+    [
+     0.142,
+     5.713
+    ],
+    [
+     -2.618,
+     7.104
+    ],
+    [
+     0.627,
+     9.408
+    ],
+    [
+     1.11,
+     11.231
+    ],
+    [
+     -5.609,
+     11.886
+    ],
+    [
+     -6.807,
+     13.367
+    ]
+   ]
+  },
+  {
+   "id": 9,
+   "kind": "synthetic",
+   "name": "S9",
+   "h": 2.5,
+   "sun": null,
+   "markers": [
+    [
+     0.063,
+     1.999
+    ],
+    [
+     1.849,
+     3.385
+    ],
+    [
+     2.377,
+     5.196
+    ],
+    [
+     0.067,
+     7.571
+    ],
+    [
+     0.892,
+     9.386
+    ],
+    [
+     3.696,
+     10.663
+    ],
+    [
+     -2.501,
+     12.903
+    ],
+    [
+     -3.625,
+     14.555
+    ]
+   ]
+  },
+  {
+   "id": 10,
+   "kind": "synthetic",
+   "name": "S10",
+   "h": 1.2,
+   "sun": null,
+   "markers": [
+    [
+     -0.311,
+     1.976
+    ],
+    [
+     -2.022,
+     3.285
+    ],
+    [
+     -2.169,
+     5.287
+    ],
+    [
+     -2.417,
+     7.175
+    ],
+    [
+     -3.983,
+     8.546
+    ],
+    [
+     -3.31,
+     10.789
+    ],
+    [
+     -0.873,
+     13.114
+    ],
+    [
+     5.843,
+     13.815
+    ]
+   ]
+  },
+  {
+   "id": 11,
+   "kind": "polyhaven",
+   "name": "meadow_2",
+   "class": "sunny",
+   "h": 1.7,
+   "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/meadow_2_2k.hdr",
+   "sha256": "18155b1114a567d3abcae29a89a4e8c12cb56fcda1edbb107fa79137f9a673f2",
+   "licence": "CC0 (polyhaven.com)"
+  },
+  {
+   "id": 12,
+   "kind": "polyhaven",
+   "name": "wide_street_01",
+   "class": "sunny",
+   "h": 1.7,
+   "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/wide_street_01_2k.hdr",
+   "sha256": "fd1d60b212dea726d27fdb6265d82b69eff0a40470e80fb180658f118ac40f86",
+   "licence": "CC0 (polyhaven.com)"
+  },
+  {
+   "id": 13,
+   "kind": "polyhaven",
+   "name": "goegap",
+   "class": "sunny",
+   "h": 1.7,
+   "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/goegap_2k.hdr",
+   "sha256": "734bd0fa0ec0241a0fc08a2ffefd6f2f1180d53da51bb740c3bf70512e6679e0",
+   "licence": "CC0 (polyhaven.com)"
+  },
+  {
+   "id": 14,
+   "kind": "polyhaven",
+   "name": "wide_street_02",
+   "class": "sunny",
+   "h": 1.7,
+   "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/wide_street_02_2k.hdr",
+   "sha256": "d4b865960adb835f7eed17cf47faaa33aa026fc7854bab3f27897bd9f628ad55",
+   "licence": "CC0 (polyhaven.com)"
+  },
+  {
+   "id": 15,
+   "kind": "polyhaven",
+   "name": "studio_garden",
+   "class": "sunny",
+   "h": 1.7,
+   "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/studio_garden_2k.hdr",
+   "sha256": "058ff245fecac3e72abf51fe66dd540e213117854ebb6141b708c6561a13ec99",
+   "licence": "CC0 (polyhaven.com)"
+  },
+  {
+   "id": 16,
+   "kind": "polyhaven",
+   "name": "snowy_park_01",
+   "class": "overcast",
+   "h": 1.7,
+   "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/snowy_park_01_2k.hdr",
+   "sha256": "b390ca5fedcf1cb5e90eab7159605e061383c247a40331c8b880357c917fddb5",
+   "licence": "CC0 (polyhaven.com)"
+  },
+  {
+   "id": 17,
+   "kind": "polyhaven",
+   "name": "tiergarten",
+   "class": "overcast",
+   "h": 1.7,
+   "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/tiergarten_2k.hdr",
+   "sha256": "fc41a9ff280d8efc354c750b080d371eb7a720ad43e23d83388afb378dff933a",
+   "licence": "CC0 (polyhaven.com)"
+  },
+  {
+   "id": 18,
+   "kind": "polyhaven",
+   "name": "urban_street_01",
+   "class": "overcast",
+   "h": 1.7,
+   "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/urban_street_01_2k.hdr",
+   "sha256": "f01830a4271be37a00af96f464c5346145b571ba2426866206650bb859e5e998",
+   "licence": "CC0 (polyhaven.com)"
+  },
+  {
+   "id": 19,
+   "kind": "polyhaven",
+   "name": "studio_small_09",
+   "class": "studio",
+   "h": 1.7,
+   "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/studio_small_09_2k.hdr",
+   "sha256": "36724313c0fc66dab126ff90f081b85a0b1ef47be65eda1417bd20b033f0573f",
+   "licence": "CC0 (polyhaven.com)"
+  },
+  {
+   "id": 20,
+   "kind": "polyhaven",
+   "name": "studio_small_03",
+   "class": "studio",
+   "h": 1.7,
+   "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/studio_small_03_2k.hdr",
+   "sha256": "156c2946a6cd0c1d8b662cd97e8a492436331ec2418a33901a324f4420618076",
+   "licence": "CC0 (polyhaven.com)"
+  }
+ ]
+}
